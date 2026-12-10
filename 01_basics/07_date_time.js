@@ -23,9 +23,9 @@ let myDate = new Date()
  console.log(myCreatedDate.toLocaleString());
  console.log(myCreatedDate.toDateString())
 
-let myTimeStamp = Date.now()
+let TimeStamp = Date.now()
 
-// console.log(myTimeStamp);
+// console.log(TimeStamp);
 // console.log(myCreatedDate.getTime());
 // console.log(Math.floor(Date.now()/1000));
 
